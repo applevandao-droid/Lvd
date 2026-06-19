@@ -1,0 +1,6 @@
+{
+  "name": "Tra Định Mức",
+  "description": "Ứng dụng tra cứu và tính toán định mức vật liệu xây dựng (vữa xây, vữa bê tông) chính xác, kết nối trực tiếp với Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
